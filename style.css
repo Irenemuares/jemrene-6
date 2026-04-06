@@ -1,0 +1,43 @@
+/* General */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0fdff;
+    margin: 0;
+    padding-top: 50px;
+}
+
+/* Navbar */
+.bg-pink {
+    background-color: #69c3ff;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(105, 213, 255, 0.7), rgba(182, 238, 255, 0.7)),
+                url('https://via.placeholder.com/1200x800');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Message */
+.message {
+    font-size: 1.0rem;
+    color: #444;
+    max-width: 500px;
+    margin: auto;
+}
+
+/* Footer */
+footer {
+    background-color:  #69bcff;
+}
+
+/* Images */
+img {
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
